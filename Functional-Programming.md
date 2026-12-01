@@ -1,12 +1,9 @@
 #### Function:
 A sequence of instructions that maps an input to an output, made up of either single[^1], or totaled[^2] valued functions.
 
-
 ```ocaml
 let square x = x * x
 ```
-
-
 $f : ℤ → ℤ \text{ such that } x ↦ x \cdot x$
 this function as $f$ from integers to integers such that $x$ maps to $x$ squared
 
