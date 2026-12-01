@@ -19,6 +19,6 @@ These are formed from specifically **transcendental retorsions**, where if you d
 
 > Proof: "Does anything really come after anything else?"
 > 
-> To even consider this doubt, I first have to think about the question and then only work out if it's true. The act of doubting itself is a mental process that gives this to that, as if nothing ever came after anything else, there would be no considering "i wonder", then, "let's see what the answer is", and everything would exist as a single moment.
+> To even consider this doubt, I first have to think about the question and then only work out if it's true. The act of doubting itself is a mental process that gives this to that, as if nothing ever came after anything else, there would be no considering "i wonder", then, "let's see what the answer is", and everything would exist as a single moment. You also can't formulate answer relevant to the question above without first knowing what the question is, so a relevant answer cannot succeed the question.
 
 [^1]: Roughly from the [Laws of Form](https://homepages.math.uic.edu/~kauffman/Laws.pdf): "We take the form of distinction for the form."
