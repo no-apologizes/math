@@ -1,0 +1,4 @@
+## Law of Non-contradiction
+Expanded, this can be interpreted as "It is impossible for the same thing to belong and not to belong at the same time to the same thing and in the same respect".[^2] Which for example, means that a shirt cannot be both pink and not at the same time, both in the fashion that the shirt is dyed.
+
+[^2]: [Aristotle on Non-contradiction](https://plato.stanford.edu/entries/aristotle-noncontradiction/#ThreVersPrinNonCont:~:text=%E2%80%9CIt%20is%20impossible%20for%20the%20same%20thing%20to%20belong%20and%20not%20to%20belong%20at%20the%20same%20time%20to%20the%20same%20thing%20and%20in%20the%20same%20respect%E2%80%9D), from the SEOF
