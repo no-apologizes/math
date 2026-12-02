@@ -1,5 +1,5 @@
 # Metatheory
-To even have logic, symbols, or numbers you need some undeniable, instantly graspable concept that needs no justification. 
+To even have logic, symbols, or numbers you need some undeniable, instantly graspable concept that needs no justification other than itself(we'll get to that).
 
 Although this thinking can be extended to thought in general, I'm only claiming these as a foundation of logic and math, not as a complete theory of thought.
 
@@ -19,6 +19,6 @@ These are formed from specifically **transcendental retorsions**, where if you d
 
 > Proof: "Does anything really come after anything else?"
 > 
-> To even consider this doubt, I first have to think about the question and then only work out if it's true. The act of doubting itself is a mental process that gives this to that, as if nothing ever came after anything else, there would be no considering "i wonder", then, "let's see what the answer is", and everything would exist as a single moment. You also can't formulate answer relevant to the question above without first knowing what the question is, so a relevant answer cannot succeed the question.
+> To even consider this doubt, I first have to think about the question and then only work out if it's true. The act of doubting itself is a mental process where this gives way to that, as if nothing ever came after anything else, there would be no considering "I wonder", then, "let's see what the answer is", and everything would exist as a single moment. You also can't formulate an answer relevant to the question above without first knowing what the question is, so a relevant answer must succeed the question.
 
 [^1]: Roughly from the [Laws of Form](https://homepages.math.uic.edu/~kauffman/Laws.pdf): "We take the form of distinction for the form."
